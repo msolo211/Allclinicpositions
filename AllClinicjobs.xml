@@ -273,47 +273,57 @@
     ]]></description>
   </job>
 
-  <!-- JOB 7 - Personal Injury Chiropractor (TX - Weslaco) -->
-  <job>
-    <referencenumber><![CDATA[7Y4XRS]]></referencenumber>
-    <requisitionid><![CDATA[7Y4XRS]]></requisitionid>
-    <title><![CDATA[Personal Injury Chiropractor]]></title>
+ 
+<!-- JOB 7 - Personal Injury Chiropractor (TX - Weslaco) -->
+<job>
+  <referencenumber><![CDATA[7Y4XRS]]></referencenumber>
+  <requisitionid><![CDATA[7Y4XRS]]></requisitionid>
+  <title><![CDATA[Personal Injury Chiropractor]]></title>
 
-    <url><![CDATA[https://chiropracticheadhunters.com/job-html?jobId=7Y4XRS#jobId=7Y4XRS]]></url>
-    <apply_url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=7Y4XRS&state=TX&sid=7Y4XRS]]></apply_url>
+  <url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=7Y4XRS&state=TX&sid=7Y4XRS]]></url>
 
-    <date><![CDATA[2026-11-04T12:00:00Z]]></date>
+  <date><![CDATA[2026-11-04T12:00:00Z]]></date>
 
-    <location>
-      <city><![CDATA[Weslaco]]></city>
-      <state><![CDATA[TX]]></state>
-      <country><![CDATA[US]]></country>
-      <postalcode><![CDATA[]]></postalcode>
-    </location>
+  <location>
+    <city><![CDATA[Weslaco]]></city>
+    <state><![CDATA[TX]]></state>
+    <country><![CDATA[US]]></country>
+    <postalcode><![CDATA[]]></postalcode>
+  </location>
 
-    <company><![CDATA[]]></company>
-    <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
-    <email><![CDATA[drm.crawford@gmail.com]]></email>
-    <jobtype><![CDATA[full-time]]></jobtype>
+  <company><![CDATA[]]></company>
+  <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
+  <email><![CDATA[drm.crawford@gmail.com]]></email>
+  <jobtype><![CDATA[full-time]]></jobtype>
 
-    <salary><![CDATA[$75,001 - $85,000]]></salary>
-    <salary_detail>
-      <min><![CDATA[75001]]></min>
-      <max><![CDATA[85000]]></max>
-      <currency><![CDATA[USD]]></currency>
-      <unit><![CDATA[YEAR]]></unit>
-      <notes><![CDATA[$75,001 - $85,000]]></notes>
-    </salary_detail>
+  <salary><![CDATA[$75,001 - $85,000]]></salary>
+  <salary_detail>
+    <min><![CDATA[75001]]></min>
+    <max><![CDATA[85000]]></max>
+    <currency><![CDATA[USD]]></currency>
+    <unit><![CDATA[YEAR]]></unit>
+    <notes><![CDATA[$75,001 - $85,000]]></notes>
+  </salary_detail>
 
-    <description><![CDATA[
+  <description><![CDATA[
 <h4>Company Description</h4>
-      <p>Years in practice have helped shape our stable and clearly defined clinical environment. We serve a patient base with a strong interest in health and wellness. Personal-injury patients make up a meaningful part of our patient base.</p>
-      <h4>Job Description</h4>
-      <p>In addition to patient care, the chiropractor will have opportunities to contribute to the continued growth of the practice. Clinical work emphasizes confident hands-on adjusting and direct patient care. Staff support and EHR systems help organize day-to-day patient care. This position also includes providing care across more than one clinic location.</p>
-      <h4>Qualifications</h4>
-      <p class="qual-intro" style="margin:.15rem 0 .55rem;">The strongest fit is a chiropractor who communicates naturally with patients and helps create a positive clinical experience.</p><ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Current Texas chiropractic licensure is required; completion of required chiropractic boards/testing is also expected.</li><li>Experience with Diversified is also valued. Familiarity with other adjunct therapies is valued.</li><li>Comfort with orthopedic testing and X-ray assessment is important for this role.</li><li>Candidates should already reside in the area.</li></ul>
-      <h4>Other Information</h4>
-      <p>Compensation ranges from $75,001 to $85,000. Benefits include malpractice coverage. The position also offers the potential for greater responsibility and future leadership over time. This is an immediate opening.</p>
-    ]]></description>
-  </job>
+<p>Years in practice have helped shape our stable and clearly defined clinical environment. We serve a patient base with a strong interest in health and wellness. Personal-injury patients make up a meaningful part of our patient base.</p>
+
+<h4>Job Description</h4>
+<p>In addition to patient care, the chiropractor will have opportunities to contribute to the continued growth of the practice. Clinical work emphasizes confident hands-on adjusting and direct patient care. Staff support and EHR systems help organize day-to-day patient care. This position also includes providing care across more than one clinic location.</p>
+
+<h4>Qualifications</h4>
+<p class="qual-intro" style="margin:.15rem 0 .55rem;">The strongest fit is a chiropractor who communicates naturally with patients and helps create a positive clinical experience.</p>
+<ul style="margin:.25rem 0 .5rem 1.1rem;">
+<li>Current Texas chiropractic licensure is required; completion of required chiropractic boards/testing is also expected.</li>
+<li>Experience with Diversified is also valued. Familiarity with other adjunct therapies is valued.</li>
+<li>Comfort with orthopedic testing and X-ray assessment is important for this role.</li>
+<li>Candidates should already reside in the area.</li>
+</ul>
+
+<h4>Other Information</h4>
+<p>Compensation ranges from $75,001 to $85,000. Benefits include malpractice coverage. The position also offers the potential for greater responsibility and future leadership over time. This is an immediate opening.</p>
+  ]]></description>
+</job>
+
 </source>
