@@ -49,7 +49,101 @@
     ]]></description>
   </job>
 
-  <!-- JOB 2 - Hands-On Wellness Chiropractor (WI - Waukesha) -->
+  <!-- JOB 2 - Sports and Rehabilitation Chiropractor (MA - Worcester) -->
+  <job>
+    <referencenumber><![CDATA[9LWCGA]]></referencenumber>
+    <requisitionid><![CDATA[9LWCGA]]></requisitionid>
+    <title><![CDATA[Sports and Rehabilitation Chiropractor]]></title>
+
+    <url><![CDATA[https://chiropracticheadhunters.com/job-html?jobId=9LWCGA#jobId=9LWCGA]]></url>
+    <apply_url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=9LWCGA&state=MA&sid=9LWCGA]]></apply_url>
+
+    <date><![CDATA[2026-05-31T12:00:00Z]]></date>
+
+    <location>
+      <city><![CDATA[Worcester]]></city>
+      <state><![CDATA[MA]]></state>
+      <country><![CDATA[US]]></country>
+      <postalcode><![CDATA[]]></postalcode>
+    </location>
+
+    <company><![CDATA[SR Sports and Rehab Chiropractic]]></company>
+    <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
+    <email><![CDATA[bostonareachiro.compost966@passinbox.com]]></email>
+    <jobtype><![CDATA[full-time]]></jobtype>
+
+    <salary><![CDATA[$75,000 - $85,000 (not including incentives)]]></salary>
+    <salary_detail>
+      <min><![CDATA[75000]]></min>
+      <max><![CDATA[85000]]></max>
+      <currency><![CDATA[USD]]></currency>
+      <unit><![CDATA[YEAR]]></unit>
+      <notes><![CDATA[$75,000 - $85,000 (not including incentives)]]></notes>
+    </salary_detail>
+
+    <description><![CDATA[
+<h4>Company Description</h4>
+      <p>We are a thriving chiropractic office serving patients throughout the Greater Boston region. The practice has developed a loyal patient following by emphasizing individualized care, healthy living, and long-term wellness strategies.<br><br>Our office environment encourages teamwork and professional growth. Providers benefit from established systems, experienced support staff, treatment resources, and modern technology that allow them to focus on delivering exceptional patient experiences.</p>
+
+      <h4>Job Description</h4>
+      <p>A full-time Chiropractor to become part of an established and steadily growing practice. We anticipate filling the position as soon as the right doctor is available.<br><br>This opportunity is well suited for a chiropractor who enjoys working with active patients, building rapport, and helping individuals make informed decisions about their health. The practice emphasizes personalized recommendations and patient-centered treatment plans rather than a one-size-fits-all approach.<br><br>Daily responsibilities include providing chiropractic care, maintaining accurate electronic documentation, educating patients on wellness principles, and working alongside a supportive clinical team. Additional therapeutic services are incorporated when appropriate, and familiarity with common adjunctive therapies is considered a plus.<br><br>Practice activity typically ranges between 21 and 30 patient visits per day, creating an excellent balance between productivity and quality patient interaction.</p>
+
+      <h4>Qualifications</h4>
+      <ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Comfortable building trust and long-term patient relationships</li><li>Positive attitude and professional demeanor</li><li>Ability to thrive in a cooperative team setting</li><li>Interest in patient education and wellness-focused care</li><li>Organized, and self-motivated with strong verbal interpersonal skills</li><li>Skilled in delivering chiropractic adjustments with confidence</li><li>Growth-minded and interested in contributing to practice success</li><li>Full-time availability preferred</li></ul>
+
+      <h4>Other Information</h4>
+      <ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Retirement plan opportunities may be available</li><li>Continuing education assistance may be offered</li><li>Welcoming environment for both experienced chiropractors and recent graduates</li><li>Opportunity for long-term professional growth and development</li><li>Salary base - $75,000 - $85,000 (not including incentives)</li></ul>
+    ]]></description>
+  </job>
+
+  <!-- JOB 3 - Full-Time Chiropractor - Ownership Track (OR - Gresham) -->
+  <job>
+    <referencenumber><![CDATA[3F9BFZ]]></referencenumber>
+    <requisitionid><![CDATA[3F9BFZ]]></requisitionid>
+    <title><![CDATA[Full-Time Chiropractor - Ownership Track]]></title>
+
+    <url><![CDATA[https://chiropracticheadhunters.com/job-html?jobId=3F9BFZ#jobId=3F9BFZ]]></url>
+    <apply_url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=3F9BFZ&state=OR&sid=3F9BFZ]]></apply_url>
+
+    <date><![CDATA[2026-06-18T12:00:00Z]]></date>
+
+    <location>
+      <city><![CDATA[Gresham]]></city>
+      <state><![CDATA[OR]]></state>
+      <country><![CDATA[US]]></country>
+      <postalcode><![CDATA[]]></postalcode>
+    </location>
+
+    <company><![CDATA[BNB]]></company>
+    <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
+    <email><![CDATA[Bodiesinbc1@gmail.com]]></email>
+    <jobtype><![CDATA[full-time]]></jobtype>
+
+    <salary><![CDATA[$87,000-$100,000 annually, based on experience, hours, production, and business generated]]></salary>
+    <salary_detail>
+      <min><![CDATA[87000]]></min>
+      <max><![CDATA[100000]]></max>
+      <currency><![CDATA[USD]]></currency>
+      <unit><![CDATA[YEAR]]></unit>
+      <notes><![CDATA[$87,000-$100,000 annually, based on experience, hours, production, and business generated]]></notes>
+    </salary_detail>
+
+    <description><![CDATA[
+<h4>Company Description</h4>
+      <p>We are an independent chiropractic practice located in a suburban setting . The practice has been established for more than 10 years and offers a traditional, welcoming office environment.<br><br>Our patient base includes general wellness care with a focus on accident recovery. Familiarity with Drop Table, Diversified, Activator, Graston, Flexion-Distraction, E-Stim, and Heat/Cold therapies is helpful.<br><br>Office features include staff support, private adjusting rooms, a large waiting room, shared office space, treatment equipment, and an established patient base.</p>
+
+      <h4>Job Description</h4>
+      <p>We are seeking a full-time Doctor of Chiropractic with an entrepreneurial mindset and an interest in potentially transitioning into an ownership role.<br><br>This position is best suited for a doctor who wants to help grow the practice, build patient relationships, and become part of the long-term future of the clinic. For the right candidate, we are open to discussing a path toward ownership or practice purchase, structured in a way that works well for everyone involved.<br><br>The ideal candidate should be comfortable not only seeing patients, but also participating in practice growth. Mentorship will be provided, and over time we will evaluate how well the doctor connects with patients, builds the schedule, and contributes to the overall growth of the practice.</p>
+
+      <h4>Qualifications</h4>
+      <ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Must be licensed or eligible for chiropractic licensure in Oregon.</li><li>Insurance panel credentialing is preferred, but not required.</li><li>Open to all experience levels.</li><li>Relocation assistance available and considered during the interview process.</li><li>Ideal-fit traits include a balanced adjusting and therapy approach, business-minded attitude, PI experience, pediatric experience, and geriatric experience.</li><li>Strong communication skills, character and  personality,</li></ul>
+
+      <h4>Other Information</h4>
+      <ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Salary range: $87,000-$100,000 annually, based on experience, hours, production, and business generated.</li><li>Incentive and bonus opportunities are also available</li><li>Open to discussing percentage credit toward a future practice purchase or ownership transition.</li><li>CE reimbursement available.</li></ul>
+    ]]></description>
+  </job>
+
+  <!-- JOB 4 - Hands-On Wellness Chiropractor (WI - Waukesha) -->
   <job>
     <referencenumber><![CDATA[WTRT9N]]></referencenumber>
     <requisitionid><![CDATA[WTRT9N]]></requisitionid>
@@ -96,7 +190,7 @@
     ]]></description>
   </job>
 
-  <!-- JOB 3 - Integrated Care Chiropractor - Clinic Director (VA - Woodbridge) -->
+  <!-- JOB 5 - Integrated Care Chiropractor - Clinic Director (VA - Woodbridge) -->
   <job>
     <referencenumber><![CDATA[M79QCM]]></referencenumber>
     <requisitionid><![CDATA[M79QCM]]></requisitionid>
@@ -141,7 +235,7 @@
     ]]></description>
   </job>
 
-  <!-- JOB 4 - Wellness and Integrated Care Chiropractor (WI - Shorewood) -->
+  <!-- JOB 6 - Wellness and Integrated Care Chiropractor (WI - Shorewood) -->
   <job>
     <referencenumber><![CDATA[CB83TM]]></referencenumber>
     <requisitionid><![CDATA[CB83TM]]></requisitionid>
@@ -185,7 +279,7 @@
     ]]></description>
   </job>
 
-  <!-- JOB 5 - Lead Chiropractor - Clinic Operations (VA - Dale City) -->
+  <!-- JOB 7 - Lead Chiropractor - Clinic Operations (VA - Dale City) -->
   <job>
     <referencenumber><![CDATA[MJZ3NY]]></referencenumber>
     <requisitionid><![CDATA[MJZ3NY]]></requisitionid>
@@ -229,7 +323,7 @@
     ]]></description>
   </job>
 
-  <!-- JOB 6 - Associate Chiropractor & Family Wellness Provider (TN - Spring Hill) -->
+  <!-- JOB 8 - Associate Chiropractor & Family Wellness Provider (TN - Spring Hill) -->
   <job>
     <referencenumber><![CDATA[717E5K]]></referencenumber>
     <requisitionid><![CDATA[717E5K]]></requisitionid>
@@ -273,57 +367,91 @@
     ]]></description>
   </job>
 
- 
-<!-- JOB 7 - Personal Injury Chiropractor (TX - Weslaco) -->
-<job>
-  <referencenumber><![CDATA[7Y4XRS]]></referencenumber>
-  <requisitionid><![CDATA[7Y4XRS]]></requisitionid>
-  <title><![CDATA[Personal Injury Chiropractor]]></title>
+  <!-- JOB 9 - Personal Injury Chiropractor (TX - Weslaco) -->
+  <job>
+    <referencenumber><![CDATA[7Y4XRS]]></referencenumber>
+    <requisitionid><![CDATA[7Y4XRS]]></requisitionid>
+    <title><![CDATA[Personal Injury Chiropractor]]></title>
 
-  <url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=7Y4XRS&state=TX&sid=7Y4XRS]]></url>
+    <url><![CDATA[https://chiropracticheadhunters.com/job-html?jobId=7Y4XRS#jobId=7Y4XRS]]></url>
+    <apply_url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=7Y4XRS&state=TX&sid=7Y4XRS]]></apply_url>
 
-  <date><![CDATA[2026-11-04T12:00:00Z]]></date>
+    <date><![CDATA[2026-11-04T12:00:00Z]]></date>
 
-  <location>
-    <city><![CDATA[Weslaco]]></city>
-    <state><![CDATA[TX]]></state>
-    <country><![CDATA[US]]></country>
-    <postalcode><![CDATA[]]></postalcode>
-  </location>
+    <location>
+      <city><![CDATA[Weslaco]]></city>
+      <state><![CDATA[TX]]></state>
+      <country><![CDATA[US]]></country>
+      <postalcode><![CDATA[]]></postalcode>
+    </location>
 
-  <company><![CDATA[]]></company>
-  <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
-  <email><![CDATA[drm.crawford@gmail.com]]></email>
-  <jobtype><![CDATA[full-time]]></jobtype>
+    <company><![CDATA[]]></company>
+    <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
+    <email><![CDATA[drm.crawford@gmail.com]]></email>
+    <jobtype><![CDATA[full-time]]></jobtype>
 
-  <salary><![CDATA[$75,001 - $85,000]]></salary>
-  <salary_detail>
-    <min><![CDATA[75001]]></min>
-    <max><![CDATA[85000]]></max>
-    <currency><![CDATA[USD]]></currency>
-    <unit><![CDATA[YEAR]]></unit>
-    <notes><![CDATA[$75,001 - $85,000]]></notes>
-  </salary_detail>
+    <salary><![CDATA[$75,001 - $85,000]]></salary>
+    <salary_detail>
+      <min><![CDATA[75001]]></min>
+      <max><![CDATA[85000]]></max>
+      <currency><![CDATA[USD]]></currency>
+      <unit><![CDATA[YEAR]]></unit>
+      <notes><![CDATA[$75,001 - $85,000]]></notes>
+    </salary_detail>
 
-  <description><![CDATA[
+    <description><![CDATA[
 <h4>Company Description</h4>
-<p>Years in practice have helped shape our stable and clearly defined clinical environment. We serve a patient base with a strong interest in health and wellness. Personal-injury patients make up a meaningful part of our patient base.</p>
+      <p>Years in practice have helped shape our stable and clearly defined clinical environment. We serve a patient base with a strong interest in health and wellness. Personal-injury patients make up a meaningful part of our patient base.</p>
+      <h4>Job Description</h4>
+      <p>In addition to patient care, the chiropractor will have opportunities to contribute to the continued growth of the practice. Clinical work emphasizes confident hands-on adjusting and direct patient care. Staff support and EHR systems help organize day-to-day patient care. This position also includes providing care across more than one clinic location.</p>
+      <h4>Qualifications</h4>
+      <p class="qual-intro" style="margin:.15rem 0 .55rem;">The strongest fit is a chiropractor who communicates naturally with patients and helps create a positive clinical experience.</p><ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Current Texas chiropractic licensure is required; completion of required chiropractic boards/testing is also expected.</li><li>Experience with Diversified is also valued. Familiarity with other adjunct therapies is valued.</li><li>Comfort with orthopedic testing and X-ray assessment is important for this role.</li><li>Candidates should already reside in the area.</li></ul>
+      <h4>Other Information</h4>
+      <p>Compensation ranges from $75,001 to $85,000. Benefits include malpractice coverage. The position also offers the potential for greater responsibility and future leadership over time. This is an immediate opening.</p>
+    ]]></description>
+  </job>
 
-<h4>Job Description</h4>
-<p>In addition to patient care, the chiropractor will have opportunities to contribute to the continued growth of the practice. Clinical work emphasizes confident hands-on adjusting and direct patient care. Staff support and EHR systems help organize day-to-day patient care. This position also includes providing care across more than one clinic location.</p>
+  <!-- JOB 10 - Integrated Care Chiropractor (NJ - Harrison) -->
+  <job>
+    <referencenumber><![CDATA[M5QCYY]]></referencenumber>
+    <requisitionid><![CDATA[M5QCYY]]></requisitionid>
+    <title><![CDATA[Integrated Care Chiropractor]]></title>
 
-<h4>Qualifications</h4>
-<p class="qual-intro" style="margin:.15rem 0 .55rem;">The strongest fit is a chiropractor who communicates naturally with patients and helps create a positive clinical experience.</p>
-<ul style="margin:.25rem 0 .5rem 1.1rem;">
-<li>Current Texas chiropractic licensure is required; completion of required chiropractic boards/testing is also expected.</li>
-<li>Experience with Diversified is also valued. Familiarity with other adjunct therapies is valued.</li>
-<li>Comfort with orthopedic testing and X-ray assessment is important for this role.</li>
-<li>Candidates should already reside in the area.</li>
-</ul>
+    <url><![CDATA[https://chiropracticheadhunters.com/job-html?jobId=M5QCYY#jobId=M5QCYY]]></url>
+    <apply_url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=M5QCYY&state=NJ&sid=M5QCYY]]></apply_url>
 
-<h4>Other Information</h4>
-<p>Compensation ranges from $75,001 to $85,000. Benefits include malpractice coverage. The position also offers the potential for greater responsibility and future leadership over time. This is an immediate opening.</p>
-  ]]></description>
-</job>
+    <date><![CDATA[2026-12-01T12:00:00Z]]></date>
 
+    <location>
+      <city><![CDATA[Harrison]]></city>
+      <state><![CDATA[NJ]]></state>
+      <country><![CDATA[US]]></country>
+      <postalcode><![CDATA[]]></postalcode>
+    </location>
+
+    <company><![CDATA[HTH]]></company>
+    <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
+    <email><![CDATA[adhaveron@aol.com]]></email>
+    <jobtype><![CDATA[full-time]]></jobtype>
+
+    <salary><![CDATA[$85,001 - $95,000]]></salary>
+    <salary_detail>
+      <min><![CDATA[85001]]></min>
+      <max><![CDATA[95000]]></max>
+      <currency><![CDATA[USD]]></currency>
+      <unit><![CDATA[YEAR]]></unit>
+      <notes><![CDATA[$85,001 - $95,000]]></notes>
+    </salary_detail>
+
+    <description><![CDATA[
+<h4>Company Description</h4>
+      <p>An established New Jersey practice with nearly four decades of clinical experience, integrating chiropractic care into a broader clinical model supported by additional resources and providers.<br><br>Our diverse patient population includes cash-paying patients, private insurance, auto accident injuries, workers' compensation and general wellness patients. Treatment extends beyond traditional spinal care to include extremity conditions involving the shoulders, knees, wrists and other areas of the body.<br><br>We value quality patient care and a comfortable, welcoming environment for patients and staff.</p>
+      <h4>Job Description</h4>
+      <p>We are seeking a chiropractor who is confident in hands-on adjusting, dedicated to patient care and interested in expanding their clinical knowledge.<br><br>The position offers exposure to diverse clinical conditions, including routine musculoskeletal complaints, traumatic injuries and patients recovering from serious injuries or surgical procedures. Treatment is individualized and adjusted according to patient progress.<br><br>Emphasis is placed on thorough clinical evaluations, accurate documentation and effective patient management. An existing support team assists with daily patient flow and clinical responsibilities.<br><br>The chiropractor will have opportunities to learn from experienced clinical leadership and contribute to practice growth through meetings, community events and other practice-development activities.</p>
+      <h4>Qualifications</h4>
+      <ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Current New Jersey chiropractic licensure required.</li><li>Confidence in hands-on adjusting and direct patient care.</li><li>Experience with Diversified adjusting techniques valued.</li><li>Familiarity with E-Stim, heat/cold and other adjunctive therapies.</li><li>Comfort performing neurological assessments and orthopedic testing.</li><li>Strong clinical documentation skills.</li><li>Willingness to learn and expand clinical capabilities.</li><li>Candidates should already reside in the surrounding area.</li></ul>
+      <h4>Other Information</h4>
+      <p>Starting annual salary ranges from $85,000 to $95,000, with compensation upward of $110,000 possible for the right candidate. Additional bonus opportunities and retirement benefits are available. The practice owner values initiative, dedication and a willingness to learn, offering opportunities for professional development, financial growth and future leadership. This is an immediate opening.</p>
+    ]]></description>
+  </job>
 </source>
