@@ -454,4 +454,48 @@
       <p>Starting annual salary ranges from $85,000 to $95,000, with compensation upward of $110,000 possible for the right candidate. Additional bonus opportunities and retirement benefits are available. The practice owner values initiative, dedication and a willingness to learn, offering opportunities for professional development, financial growth and future leadership. This is an immediate opening.</p>
     ]]></description>
   </job>
+
+  <!-- JOB 11 - Chiropractor - Injury Recovery and Wellness (TX - McAllen) -->
+  <job>
+    <referencenumber><![CDATA[QZYC47]]></referencenumber>
+    <requisitionid><![CDATA[QZYC47]]></requisitionid>
+    <title><![CDATA[Chiropractor - Injury Recovery and Wellness]]></title>
+
+    <url><![CDATA[https://chiropracticheadhunters.com/job-html?jobId=QZYC47#jobId=QZYC47]]></url>
+    <apply_url><![CDATA[https://chiropracticheadhunters.com/candidate-start?jobId=QZYC47&state=TX&sid=QZYC47]]></apply_url>
+
+    <date><![CDATA[2026-12-03T12:00:00Z]]></date>
+
+    <location>
+      <city><![CDATA[McAllen]]></city>
+      <state><![CDATA[TX]]></state>
+      <country><![CDATA[US]]></country>
+      <postalcode><![CDATA[]]></postalcode>
+    </location>
+
+    <company><![CDATA[NSPM]]></company>
+    <company_url><![CDATA[https://chiropracticheadhunters.com]]></company_url>
+    <email><![CDATA[drm.crawford@gmail.com]]></email>
+    <jobtype><![CDATA[full-time]]></jobtype>
+
+    <salary><![CDATA[$75,001 to $85,000 and includes malpractice coverage]]></salary>
+    <salary_detail>
+      <min><![CDATA[75001]]></min>
+      <max><![CDATA[85000]]></max>
+      <currency><![CDATA[USD]]></currency>
+      <unit><![CDATA[YEAR]]></unit>
+      <notes><![CDATA[$75,001 to $85,000 and includes malpractice coverage]]></notes>
+    </salary_detail>
+
+    <description><![CDATA[
+<h4>Company Description</h4>
+      <p>Our established practice provides chiropractic services within a structured, supportive clinical environment. We care for a diverse patient population seeking improved mobility, overall wellness and recovery from injuries. Years of experience have helped establish an organized approach to patient care and daily clinic operations.</p>
+      <h4>Job Description</h4>
+      <p>This opportunity is ideal for a chiropractor who enjoys hands-on adjusting, building patient relationships and contributing to a growing practice. An established support team and electronic health records system assist with daily clinical operations, allowing the doctor to focus on patient care.<br><br>Responsibilities include treating patients at multiple clinic locations and participating in the continued development of the practice.</p>
+      <h4>Qualifications</h4>
+      <ul style="margin:.25rem 0 .5rem 1.1rem;"><li>Proficiency in hands-on adjusting, with experience in Diversified techniques preferred.</li><li>Ability to perform orthopedic evaluations and assess diagnostic X-rays.</li><li>Active Texas chiropractic license and successful completion of required board examinations.</li><li>Familiarity with complementary therapeutic modalities.</li><li>Currently residing within the surrounding area.</li></ul>
+      <h4>Other Information</h4>
+      <p>Annual compensation ranges from $75,001 to $85,000 and includes malpractice coverage. Opportunities for professional advancement, increased responsibilities and future leadership are available as the practice continues to develop. The position is available for an immediate start.</p>
+    ]]></description>
+  </job>
 </source>
